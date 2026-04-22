@@ -1,0 +1,94 @@
+.container-global{
+    background-color: rgba(231, 231, 231, 0.6);
+    width: 80%;
+    height: 100%;
+    margin: 2% auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    width: 60%;
+    margin: 2% auto;
+}
+
+
+.responder-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.btn-responder{
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.respuesta{
+    display: none;
+}
+
+.texto{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.responder{
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+}
+
+.pagination{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.page-link-siguiente{
+    margin-left: 40px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 150px;
+}
+
+.btn{
+    margin: auto;
+}
+
+@media screen and (max-width:768px) {
+    .container{
+        width: 100%;
+    }
+
+    .responder-container{
+        margin-top: 10px;
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .btn-responder{
+        position: absolute;
+    right: 1px;
+    top: 20px;
+    }
+
+    .respuesta{
+        max-width: 90%;
+        margin-top: 50px;
+    }
+
+    .pagination{
+        display: flex;
+        flex-direction: row;
+    }
+
+}
+
+

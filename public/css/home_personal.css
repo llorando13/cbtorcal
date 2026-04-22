@@ -1,0 +1,175 @@
+/* Estilos generales para secciones principales */
+.asistencia,
+.convocatoria,
+.jugadores,
+.contactos,
+.asistencias,
+.horarios {
+  background-color: var(--background-color, #f0f8ff);
+  border-bottom: 2px solid #000;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.asistencia:hover,
+.convocatoria:hover,
+.jugadores:hover,
+.contactos:hover,
+.asistencias:hover,
+.horarios:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 16px rgba(0,0,0,0.12);
+}
+
+/* Contenedor interno común */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  min-height: 120px;
+  box-sizing: border-box;
+}
+
+.container > div {
+  flex: 1 1 33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.seccion-texto {
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  font-size: 1.1rem;
+  color: #003366;
+  font-weight: 600;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.seccion-boton {
+  justify-content: center;
+  align-items: center;
+}
+
+.seccion-imagen {
+  align-items: center;
+}
+
+.seccion-imagen img {
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* Contactos */
+.contacto {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.datos-contacto {
+  flex: 1 1 22%;
+  min-width: 200px;
+  margin: 10px;
+  background-color: #ffffff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.datos-contacto:hover {
+  transform: translateY(-4px);
+}
+
+/* Convocatorias */
+.convocatorias {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--background-color, #f9f9f9);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.convocatorias h3 {
+  font-size: 1.4rem;
+  color: #002244;
+  margin-bottom: 15px;
+}
+
+.convocados {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.convocado {
+  flex: 1 1 18%;
+  min-width: 120px;
+  max-width: 160px;
+  margin: 10px;
+  background-color: #e6f2ff;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Enlaces */
+a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .container > div {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .seccion-texto {
+    font-size: 1rem;
+    margin-top: 10px;
+  }
+
+  .seccion-boton {
+    flex-direction: column;
+  }
+
+  .seccion-imagen {
+    margin-top: 10px;
+  }
+
+  .convocados {
+    justify-content: center;
+  }
+
+  .convocado {
+    width: 40%;
+  }
+
+  .datos-contacto {
+    flex: 1 1 90%;
+    text-align: center;
+  }
+}

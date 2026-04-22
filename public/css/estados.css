@@ -1,0 +1,147 @@
+.mejoras-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    height: auto;
+}
+
+.mejora {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 40px;
+    margin: 40px;
+    background: #2c3e50;
+    border-radius: 1rem;
+    color: white;
+    border: 2px solid transparent;
+    transition: border 0.4s ease;
+}
+
+/* Borde al hacer hover */
+.mejora:hover {
+    border: 2px solid #1abc9c ;
+    background: #e9e6e6;
+    color: black;
+}
+
+/* Efecto de flash deslizante */
+.mejora::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -75%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        120deg,
+        transparent,
+        rgba(0, 0, 0, 0.4),
+        transparent
+    );
+    transform: skewX(-25deg);
+}
+
+
+/* Animación de desplazamiento */
+.mejora:hover::before {
+    animation: flash-slide 0.7s ease forwards;
+}
+
+@keyframes flash-slide {
+    0% { left: -75%; }
+    100% { left: 125%; }
+}
+
+@media screen and (min-width:900px){
+    .mejora{
+        width: 40%;
+    }
+}
+
+
+.evaluacion-container {
+    padding: 16px;
+}
+
+.evaluacion-container h2 {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.bloque {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* espacio vertical entre elementos */
+}
+
+.fila-flex {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* espacio entre checkbox y texto */
+}
+
+
+.fila-flex strong {
+  width: 140px; /* Ajusta este ancho según tu diseño */
+  display: inline-block;
+  font-weight: bold;
+}
+
+
+.checkbox-cuadro {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: 1px solid black;
+}
+
+.checkbox-cuadro.verde { background-color: #22c55e; }
+.checkbox-cuadro.rojo { background-color: #ef4444; }
+.checkbox-cuadro.gris { background-color: #f3f4f6; }
+
+
+.bloque span {
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+textarea {
+    margin-top: 8px;
+    width: 100%;
+    min-height: 48px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+}
+
+.btn-guardar {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 30%;
+}
+
+.btn-guardar:hover {
+    background-color: #1e4fbf;
+}
+
+.mensaje-status {
+    margin-top: 8px;
+    color: #16a34a;
+}

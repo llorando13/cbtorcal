@@ -1,0 +1,21 @@
+<section class="foro">
+            <div class="container">
+                <div class="seccion-texto">
+                    <h3>Foro</h3>
+                    <span>Podras usar este apartado para preguntar a compañeros y entrenador, con un par de pasos, postear y
+                        usarlo como una red social mas</span>
+                </div>
+
+
+
+                <div class="seccion-boton">
+                    <a href="{{ route('lista-post', ['equipo' => auth()->user()->equipo]) }}"><button
+                            class="btn-foro">Postear</button></a>
+                </div>
+
+                <div class="seccion-imagen">
+                    <img src="{{ asset('css/img/entrenador/foro.png') }}" alt="asistencia">
+                </div>
+
+            </div>
+        </section>

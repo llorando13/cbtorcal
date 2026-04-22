@@ -1,0 +1,151 @@
+<div class="container-tabla">
+        <table>
+            <thead>
+                <tr>
+                    <th>Jugadores</th>
+                    @foreach ($jugadores as $jugador)
+                        <th>{{ $jugador->nombre }}</th>
+                    @endforeach
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Entrada Izquierda</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Entrada_izquierda }}</td>
+                    @endforeach
+
+
+
+                </tr>
+
+
+                <tr>
+                    <td>Entrada Derecha</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Entrada_derecha }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Tiro en Estatico</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Tiro_en_estatico }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Manejo</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Manejo }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Fisico</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Fisico }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Pase</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Pase }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Toma de Desicion</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Toma_desicion }}</td>
+                    @endforeach
+                </tr>
+                <tr>
+                    <td>Defensa</td>
+                    @foreach ($jugadores as $jugador)
+                        <td>{{ $jugador->Defensa }}</td>
+                    @endforeach
+                </tr>
+
+                <tr>
+                    <td>Botones</td>
+                    @foreach ($jugadores as $jugador)
+                        <td><a data-bs-toggle="modal" data-bs-target="#modalHabilidades{{$jugador->id}}"><img
+                                    src="{{ asset('css/img/editar.png') }}" alt="" class="image-editar"></a>
+                        </td>
+                        <!-- Modal -->
+                    <div class="modal fade" id="modalHabilidades{{$jugador->id}}" tabindex="-1" aria-labelledby="exampleModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h1 class="modal-title fs-5" id="exampleModalLabel">Modificar Habilidades</h1>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <form action="{{route('actualizar-jugador',['id'=>$jugador->id])}}" method="POST">
+                                    @csrf
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Entrada Izquierda</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtEI" value="{{$jugador->Entrada_izquierda}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Entrada Derecha</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtED" value="{{$jugador->Entrada_derecha}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Tiro en Estatico</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtTE" value=" {{$jugador->Tiro_en_estatico}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Manejo</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtManejo" value=" {{$jugador->Manejo}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Fisico</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtFisico" value=" {{$jugador->Fisico}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Pase</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtPase" value=" {{$jugador->Pase}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Toma de Desiciones</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtTD" value=" {{$jugador->Toma_desicion}}">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="exampleInputEmail1" class="form-label">Defensa</label>
+                                        <input type="text" class="form-control" id="exampleInputEmail1"
+                                            aria-describedby="emailHelp" name="txtDefensa" value=" {{$jugador->Defensa}}">
+                                    </div>
+                                    <button type="submit" class="btn btn-primary">Actualizar</button>
+                                </form>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary"
+                                    data-bs-dismiss="modal">Cerrar</button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                    @endforeach
+
+
+
+
+
+
+                </tr>
+
+            </tbody>
+
+        </table>
+    </div>
+
+

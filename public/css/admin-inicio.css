@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+@import 'css/app.css';
+
+* {
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.2s ease-in-out;
+}
+
+button, a, input, select {
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.02);
+  opacity: 0.9;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #2e2e2e;
+}
+
+/* Layout Principal */
+.contenedor {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.menuHorizontal, .fondo-gris {
+    width: 250px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-right: 1px solid #1a252f;
+}
+
+.menuHorizontal a,
+.fondo-gris a {
+    text-decoration: none;
+    color: inherit;
+    padding: 12px 20px;
+    margin: 10px 0;
+    width: 90%;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.menuHorizontal a:hover,
+.fondo-gris a:hover {
+    background-color: #34495e;
+}
+
+.activo {
+    background-color: #1abc9c !important;
+    color: white;
+    font-weight: bold;
+}
+
+.fondo-azul,
+.containerAdmin,
+.contenido {
+    flex: 1;
+    padding: 30px;
+    background-color: #ecf0f3;
+    overflow-y: auto;
+}
+
+/* Títulos */
+.containerAdmin h2 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+
+/* Tablas */
+.tablaContainer {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.table thead {
+    background-color: var(--primary-color-alt);
+    color: white;
+}
+
+.table th,
+.table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.table tr:hover {
+    background-color: #f4f4f4;
+}
+
+/* Formularios */
+form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+    box-shadow: 0 2px 6px rgb(206 29 205 / 31%);
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #fafafa;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #1abc9c;
+    background-color: #fff;
+}
+
+/* Botones */
+button, .btn {
+    background: linear-gradient(45deg, var(--primary-color-alt), var(--primary-color));
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    margin: 10px 5px;
+}
+
+button:hover, .btn:hover {
+    background: linear-gradient(45deg, var(--primary-color), var(--primary-color-alt));
+}
+
+/* Buscador */
+.buscar {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.buscar input {
+    max-width: 500px;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Paginación */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.pagination a {
+    margin: 0 5px;
+    background: linear-gradient(45deg, var(--gradient-end), var(--gradient-hover-start));
+    color: white;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    width: 40%;
+    text-align: center;
+    
+}
+
+.pagination a:hover {
+    background: linear-gradient(45deg, var(--gradient-hover-start), var(--gradient-end));
+    transform: scale(1.1);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 10% auto;
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Mensajes */
+.status {
+    background-color: #dff0d8;
+    color: #3c763d;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+.eliminado {
+    background-color: #f2dede;
+    color: #a94442;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 20px auto;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .contenido{
+        padding: 10px;
+    }
+    .contenedor {
+        flex-direction: column;
+    }
+
+    .menuHorizontal,
+    .fondo-gris {
+        flex-direction: row;
+        width: 100%;
+        overflow-x: auto;
+        justify-content: center;
+    }
+
+    .tablaContainer {
+        overflow-x: auto;
+        width: 100%;
+        padding: 10px;
+        margin: 0;
+    }
+
+    .tablaContainer table {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .table th, .table td {
+        padding: 14px 10px;
+    }
+
+    .containerAdmin {
+        padding: 10px;
+    }
+    
+    .fondo-azul{
+        padding: 0;
+    }
+
+    form {
+        padding: 20px;
+        width: 95%;
+    }
+
+    .buscar {
+        flex-direction: column;
+    }
+
+    .buscar input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .pagination a{
+        width: 100%;
+    }
+}
+
+
+/* Fondo del modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+
+/* Contenido del modal */
+.modal-contenido {
+    background-color: #fff;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 900px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Botón cerrar */
+.cerrar {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cerrar:hover {
+    color: #000;
+}
+
+/* Tabla duplicados */
+.tabla-duplicados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabla-duplicados th,
+.tabla-duplicados td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.tabla-duplicados th {
+    background-color: #f4f4f4;
+}
+
+/* Anular estilos generales de form para el botón eliminar */
+.form-eliminar {
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline !important;
+    width: auto !important;
+    background: none !important;
+    border: none !important;
+}
+
+/* Mantener solo el estilo del botón */
+.form-eliminar .btn-eliminar {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #fff;
+    background-color: #e74c3c;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.form-eliminar .btn-eliminar:hover {
+    background-color: #c0392b;
+}
+

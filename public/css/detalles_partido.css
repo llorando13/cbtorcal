@@ -1,0 +1,45 @@
+.container-global{
+    display: flex;
+    width: 100%;
+    height: 90vh;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.detalles{
+    width: 500px;
+    height: 500px;
+    background-color: #C6E2F1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.equipos{
+    display: flex;
+    align-items: center;
+}
+.equipos>div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.equipos img{
+    width: 100px;
+    height: 100px;
+}
+
+
+.lugar a{
+    display: flex;
+    align-items: center;
+}
+
+.lugar img{
+    width: 50px;
+    height: 50px;
+}

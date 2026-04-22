@@ -1,0 +1,49 @@
+.lista{
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(231, 231, 231, 0.8);
+    display: flex;
+    flex-wrap: wrap
+}
+
+.contactos{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+}
+
+.lista ul li{
+    display: flex;
+    margin-top: 20px;
+}
+
+.lista ul li a{
+    height: 3%;
+}
+.lista>ul>li>a:hover{
+    text-decoration: underline;
+}
+
+img{
+    margin-left: 10px;
+    width: 50px;
+}
+
+
+@media screen and (max-width:768px){
+    .lista{
+        flex-direction: column;
+        align-items: center;
+    }
+    ul{
+        align-items: center;
+    }
+
+    .contactos{
+        width: 100%;
+    }
+
+    li{
+        margin-top: 20px;
+    }
+}

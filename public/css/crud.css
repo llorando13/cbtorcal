@@ -1,0 +1,114 @@
+body{
+    position: relative;
+}
+
+.container-global{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.menu-lateral{
+    width: 10%;
+    background-color: rgba(226, 221, 217, 0.7);
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-lateral>div{
+    display: flex;
+    width: 100%;
+    height: 40%;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-lateral>div button{
+    border: none;
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    box-shadow: none;
+}
+
+.menu-lateral>div button:active{
+    background-color: aqua;
+}
+
+.contenedor2{
+    width: 90%;
+    height: 100%;
+    background-color: rgba(198, 226, 241, 1);
+    overflow-y: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.botones{
+    display: flex;
+    justify-content:center;
+    padding:5px
+}
+
+.table{
+    width: 80%;
+}
+
+.botones button{
+    width: 150px;
+    margin-right: 50px;
+    height: 50px;
+    border-radius: 10px;
+    font-weight: 100;
+}
+
+.table .ver{
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+}
+
+
+
+
+@media screen and (max-width:768px) {
+
+    .container-global{
+        flex-direction: column;
+    }
+
+    .menu-lateral{
+        width: 100%;
+        flex-direction: row;
+    }
+
+    .menu-lateral>div{
+        margin: 20px;
+    }
+
+    .menu-lateral>div button{
+        border-radius: 20px;
+    }
+
+    .contenedor2{
+        width: 100%;
+    }
+    .table .ver{
+        width: 120px;
+        height: 40px;
+        border-radius: 10px;
+        margin: auto;
+        font-size: 12px;
+    }
+    .botones button{
+        margin: auto;
+    }
+
+
+
+}
+
+
+

@@ -1,0 +1,62 @@
+/* Estilos generales del formulario */
+form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+form div {
+    margin-bottom: 20px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #333;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    background-color: #6f42c1;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+form button:hover {
+    background-color: #5a2b9d;
+}
+
+form .error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+form .success {
+    color: green;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+

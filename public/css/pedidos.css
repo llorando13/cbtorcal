@@ -1,0 +1,253 @@
+:root {
+  --primary-color: #6a0dad;          /* Morado oscuro */
+  --primary-color-alt: #9b30ff;      /* Morado claro */
+  --button-color: #ff7e00;           /* Naranja sólido */
+  --button-hover: #ffae42;           /* Naranja claro */
+  --text-color: #fff;
+  --input-bg: #fff;
+  --input-border: #ddd;
+  --error-color: #ff4d4d;
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*{
+    font-size: 20px
+    ;
+}
+    /* Contenedor del mensaje de éxito */
+.status {
+    background-color: #d4edda;  /* verde claro */
+    color: #155724;             /* texto verde oscuro */
+    border: 1px solid #c3e6cb;
+    padding: 12px 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Contenedor del mensaje de error */
+.error {
+    background-color: #f8d7da;  /* rojo claro */
+    color: #721c24;             /* texto rojo oscuro */
+    border: 1px solid #f5c6cb;
+    padding: 12px 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Formulario */
+form {
+    max-width: 400px;
+    margin: 0 auto 40px auto;
+    padding: 25px;
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-color-alt));;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Grupo de formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Inputs */
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+/* Input focus */
+input[type="text"]:focus {
+    border-color: #007BFF;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Botón */
+button[type="submit"] {
+    background-color: var(--button-color);
+    color: white;
+    font-weight: 700;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--button-hover);
+}
+
+
+#multiStepForm {
+  min-width: 90%;
+  margin: 30px auto;
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-color-alt));
+  padding: 30px 30px 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  color: var(--text-color);
+}
+
+#multiStepForm h2, #multiStepForm h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.form-group, label {
+  display: block;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+input[type="text"],
+input[type="number"],select, option {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1.8px solid var(--input-border);
+  font-size: 15px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+  color: #222;
+}
+
+input[type="text"]:disabled {
+  background: #eee;
+  color: #666;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: var(--button-color);
+  outline: none;
+  box-shadow: 0 0 5px var(--button-color);
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.5);
+  vertical-align: middle;
+  cursor: pointer;
+  accent-color: var(--button-color);
+}
+
+.checkboxes label {
+  font-weight: normal;
+  cursor: pointer;
+  display: block;
+  margin-bottom: 8px;
+}
+
+button {
+  display: inline-block;
+  background: var(--button-color);
+  border: none;
+  color: var(--text-color);
+  font-weight: 700;
+  font-size: 18px;
+  padding: 14px 0;
+  width: 100%;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+  box-shadow: 0 6px 15px rgba(255,126,0,0.6);
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--button-hover);
+}
+
+button[type="button"] {
+  background: transparent;
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+  box-shadow: none;
+  margin-top: 15px;
+}
+
+button[type="button"]:hover {
+  background: var(--text-color);
+  color: var(--primary-color);
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  white-space: pre-line; /* para respetar saltos de línea */
+}
+
+
+
+@media (max-width: 540px) {
+  #multiStepForm {
+    padding: 20px 20px 30px 20px;
+    min-width: 90%;
+  }
+  
+
+  button {
+    font-size: 16px;
+  }
+}
+
+
+/* Contenedor principal */
+.ins-container {
+  display: flex;
+  min-height: 100vh;
+  gap: 20px;
+  padding: 10px;
+}
+
+/* Cada cuadro */
+.ins-container .box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6a0dad, #9b30ff);
+  color: white;
+  font-size: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeInUp 1s forwards;
+  padding: 20px;
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Móvil */
+@media screen and (max-width: 768px) {
+  .ins-container { flex-direction: column; }
+  .ins-container .box { flex: 0 0 100%; width: 100%; }
+}
+
+
+
